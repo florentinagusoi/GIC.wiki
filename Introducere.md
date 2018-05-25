@@ -1,0 +1,1 @@
+Acest proiect determina daca un cuvant apartine gramaticii independente de context
