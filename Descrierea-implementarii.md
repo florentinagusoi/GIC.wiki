@@ -1,0 +1,1 @@
+Programul este format dintr-o functie recursiva care genereaza toate cuvintele care pot fi produse cu numarul de litere al cuvantului initial. De asemenea, exista si o functie care inlocuieste o litera mare gasita pe pozitia "poz" cu un sir de caractere transmis ca parametru formal.
